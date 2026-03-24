@@ -1,0 +1,11 @@
+{
+  "name": "line",
+  "description": "Line Messaging channel for Claude Code — webhook bridge with allowlist access control.",
+  "version": "0.1.0",
+  "keywords": [
+    "line",
+    "messaging",
+    "channel",
+    "mcp"
+  ]
+}

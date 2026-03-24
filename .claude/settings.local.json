@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.claude/channels/discord)",
+      "Read(//Users/highker/.claude/channels/**)",
+      "Bash(chmod 600 ~/.claude/channels/discord/.env)",
+      "Bash(chmod 600 ~/.claude/channels/telegram/.env)",
+      "Skill(update-config)",
+      "Skill(telegram:configure)",
+      "mcp__plugin_line_line__reply",
+      "WebSearch",
+      "mcp__plugin_line_line__download_attachment",
+      "Bash(python3 -m json.tool)",
+      "Read(//Users/highker/.claude/**)",
+      "Bash(python3:*)",
+      "Bash(curl:*)",
+      "Read(//Users/highker/.bun/bin/**)",
+      "Bash(command -v bun)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/highker/**)"
+    ]
+  }
+}

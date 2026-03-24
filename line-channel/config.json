@@ -1,0 +1,8 @@
+{
+  "channel_access_token": "YOUR_CHANNEL_ACCESS_TOKEN",
+  "admin_line_id": "YOUR_ADMIN_LINE_ID",
+  "weekly_report": {
+    "enabled": true,
+    "schedule": "每週一早上 9:00"
+  }
+}

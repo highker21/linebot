@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "line": {
+      "command": "bun",
+      "args": ["run", "--cwd", "./line-channel", "--shell=bun", "--silent", "start"]
+    }
+  }
+}

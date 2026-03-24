@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "local-plugins",
+  "description": "Local Claude Code plugins",
+  "owner": {
+    "name": "highker"
+  },
+  "plugins": [
+    {
+      "name": "line",
+      "description": "Line Messaging channel for Claude Code — webhook bridge with allowlist access control.",
+      "source": "./plugins/line"
+    }
+  ]
+}

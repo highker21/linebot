@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "line": {
+      "command": "/Users/highker/.bun/bin/bun",
+      "args": ["run", "--cwd", "${CLAUDE_PLUGIN_ROOT}", "--shell=bun", "--silent", "start"],
+      "env": {
+        "PATH": "/Users/highker/.bun/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
